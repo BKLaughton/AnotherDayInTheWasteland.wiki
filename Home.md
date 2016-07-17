@@ -41,6 +41,22 @@ Trashcan Carla - Surly caravan trader. To be fair, I did almost bayonette her, a
 
 Paladin Danse - Leader of a local chapter of the Brotherhood of Steel. Likes me. Preston hates him. My plan B.
 
+Dr Harriet - literally a wastelander I nominated to be medic at Tenpines Tower, who now demands to be addressed as 'Dr.'
+
+Silas Acutt - Greasy gun merchant at Tenpines, with an even greasier suit.
+
+Myrtle 'Motorella' Simpson - beatnik-greaser fashionista, clothing peddler at Tenpines Tower shopping empourium. Ball-peen's 'bitch.'
+
+JP - anxious quatermaster and general provisioner of Tenpines Tower - not sure if it's 'John Paul' or John-Paul.
+
+Dillon - Tenpines' leatherclad, goggled, self-styled badass. Part-time scavenger, full-time douche-canoe.
+
+Raul - 2IC of security at Tenpines. Has a commie vibe, but I don't want to confiscate his beret, so I guess it doesn't matter.
+
+Mendelson - Head of security at Tenpines. He brought the cop-stache, so I gave him the aviators and a .44. He didn't get it.
+
+Lisa 'Ball-peen' Morrison - Armourer at Tenpines. Bulldyke, Motorella's girlfriend, very reliable. 
+
 
 ## Settlements
 
@@ -61,8 +77,26 @@ Starlight Stadium
 Thicket Prison Camp and Mirelurk Hatchery
 
 
-## Misc
+## Plotlines
+
+Rivalry with Preston Garvey
 
 Riotball
+
+Getting in deeper with Rainbow Jane
+
+Geopolitically isolating Diamond City
+
+Out-manoeuvring and incorporating Bunker Hill - building trade network with Geoff Harvey to compete with Old man Stockton 
+
+Finding Shaun
+
+Developing General ChugChug
+
+Tentative relations with the Brotherhood of Steel
+
+Sticky Joe and Dogpaste
+
+Rob and Elaine Paula want more say in Tenpines because it's 'theirs.'
 
 
