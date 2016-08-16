@@ -81,7 +81,7 @@ Thicket Prison Camp and Mirelurk Hatchery
 
 Rivalry with Preston Garvey
 
-Riotball
+[[Riotball]]
 
 Getting in deeper with Rainbow Jane
 
